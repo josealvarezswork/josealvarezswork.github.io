@@ -197,6 +197,13 @@
   font-style: normal;
 }
 
+.list-column li a {
+  color: var(--accent-text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Responsive */
 @media (max-width: 700px) {
   .intro-grid {

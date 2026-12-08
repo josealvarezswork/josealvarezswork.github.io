@@ -11,9 +11,10 @@
   <meta property="og:description" content="Why, what for and how: the flows I have built so far and what is still unproven.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://odejbyjose.com/pages/agentic-workflows.html">
-  <meta property="og:image" content="https://odejbyjose.com/assets/img/og-cover.jpg">
+  <meta property="og:image" content="https://odejbyjose.com/assets/img/og-cover-d.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jose Alvarez: UI/UX designer, getting closer to the code, with the Cuak and Duo Git mascots">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://odejbyjose.com/pages/agentic-workflows.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,9 +25,9 @@
   <link rel="stylesheet" href="../assets/css/tokens.css?v=10" />
   <link rel="stylesheet" href="../assets/css/system.css?v=7">
   <link rel="stylesheet" href="../assets/css/pages.css?v=5">
-  <link rel="stylesheet" href="../assets/css/paper.css?v=28" />
+  <link rel="stylesheet" href="../assets/css/paper.css?v=29" />
   <link rel="stylesheet" href="../assets/css/same-page.css?v=3">
-  <link rel="stylesheet" href="../assets/css/agentic-workflows.css?v=1">
+  <link rel="stylesheet" href="../assets/css/agentic-workflows.css?v=4">
 </head>
 
 <body>
@@ -61,9 +62,8 @@
       <div class="nav-links">
           <a href="../index.html#work"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-view"/></svg>Work</a>
           <a data-review="hidden" href="./methodology.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-read"/></svg>Framework</a>
-          <a href="./craft.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-build"/></svg>Craft</a>
-          <a href="./resume.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-resume"/></svg>Resume</a>
           <a href="./about.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-about"/></svg>About</a>
+          <a href="./resume.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-resume"/></svg>Resume</a>
         </div>
     </nav>
   </header>
@@ -117,9 +117,13 @@
       <div class="container">
         <span class="section-label">Why</span>
         <h2 class="section-title">A clean result <span class="accent">can be wrong</span></h2>
-        <p class="section-text">
-          My first check on Cuak, a concept project of mine, reported 0 errors. It had skipped every text with more than one color. My own portfolio pages also disagreed with each other. Both problems showed up once something looked for them on purpose.
-        </p>
+        <p class="section-text">It happened with Know your design, checking the screens of Cuak, a concept project of mine.</p>
+        <ol class="ul-stages ag-story" aria-label="What happened, the cause and the fix">
+          <li><span class="ul-num">1</span><div><strong>What happened</strong><span class="ul-gate">The first check reported 0 errors.</span></div></li>
+          <li><span class="ul-num">2</span><div><strong>The cause</strong><span class="ul-gate">It skipped every text with more than one color, so those texts were never looked at.</span></div></li>
+          <li><span class="ul-num">3</span><div><strong>The fix</strong><span class="ul-gate">The check now reads them. It found 6 errors: three texts with colors set by hand. A run also fails when a rule had nothing to look at, unless the project accepts it.</span></div></li>
+        </ol>
+        <p class="section-text" style="margin-top:var(--s-24)">Same Page started from a similar problem: my own portfolio pages disagreed with each other.</p>
       </div>
     </section>
 
@@ -148,7 +152,7 @@
           <li><span class="ul-num">4</span><div><strong>Me, deciding</strong><span class="ul-gate">What to fix, what counts as an exception and what gets published.</span></div></li>
         </ol>
         <p class="section-text" style="margin-top:var(--s-24)">
-          Not every step is enforced by code. Looking at the screens after a pass, for example, happens only if someone does it.
+          Not every step is enforced by code. Some still need a designer, like looking at the screens after a pass.
         </p>
       </div>
     </section>
@@ -159,58 +163,102 @@
         <span class="section-label">Folder organisation</span>
         <h2 class="section-title">A folder should answer <span class="accent">one question</span></h2>
         <p class="section-text">
-          These are tools, not apps, so they do not follow an app layout. Files are separated by what they are for and where they run.
+          These are tools, not apps, so they do not follow an app layout. Read across: one question, and where each tool answers it.
         </p>
-        <div class="ul-two">
-          <figure class="ag-tree">
-            <figcaption>Know your design</figcaption>
-<pre><code>know-your-design/
-├── README.md    what it is
-├── CLAUDE.md    rules for the agent
-├── GUIDE.md     set up a project
-├── BUILD.md     build a system first
-├── skill/       the procedure
-├── engine/      runs inside Figma
-├── src/         runs in Node
-├── projects/    one config per file
-├── tests/       does the tool work?
-├── evidence/    what each run found
-└── audit/       how it was broken</code></pre>
-          </figure>
-          <figure class="ag-tree">
-            <figcaption>Same Page</figcaption>
-<pre><code>same-page/
-├── README.md    what it is
-├── CLAUDE.md    rules for the agent
-├── skill/same-page/
-│   ├── SKILL.md     the procedure
-│   ├── stages/      one guide each
-│   ├── references/  shared rules
-│   └── scripts/     the validator
-├── tests/       does the tool work?
-├── examples/    real runs
-├── docs/        design notes
-└── scripts/     syncs the skill</code></pre>
-          </figure>
+        <div class="ag-map">
+          <div class="ag-map-head" aria-hidden="true"><span>Question</span><span>Know your design</span><span>Same Page</span></div>
+          <ul class="ag-rows">
+          <li class="ag-row ag-row--what">
+            <div class="ag-q">
+              <span class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg></span>
+              <h3>What is it?</h3>
+            </div>
+            <div class="ag-cell"><p class="ag-tool">Know your design</p><ul class="ag-items">
+                <li class="ag-file"><code>README.md</code><span>start here</span></li>
+                <li class="ag-file"><code>GUIDE.md</code><span>set up a project</span></li>
+                <li class="ag-file"><code>BUILD.md</code><span>build a system first</span></li>
+              </ul></div>
+            <div class="ag-cell"><p class="ag-tool">Same Page</p><ul class="ag-items">
+                <li class="ag-file"><code>README.md</code><span>start here</span></li>
+                <li class="ag-dir"><code>docs/</code><span>design notes</span></li>
+              </ul></div>
+          </li>
+          <li class="ag-row ag-row--agent">
+            <div class="ag-q">
+              <span class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span>
+              <h3>How should the agent work?</h3>
+            </div>
+            <div class="ag-cell"><p class="ag-tool">Know your design</p><ul class="ag-items">
+                <li class="ag-file"><code>CLAUDE.md</code><span>rules</span></li>
+                <li class="ag-dir"><code>skill/</code><span>the procedure</span></li>
+              </ul></div>
+            <div class="ag-cell"><p class="ag-tool">Same Page</p><ul class="ag-items">
+                <li class="ag-file"><code>CLAUDE.md</code><span>rules</span></li>
+                <li class="ag-file"><code>SKILL.md</code><span>the procedure</span></li>
+                <li class="ag-dir"><code>stages/</code><span>one guide each</span></li>
+                <li class="ag-dir"><code>references/</code><span>shared rules</span></li>
+              </ul></div>
+          </li>
+          <li class="ag-row ag-row--runs">
+            <div class="ag-q">
+              <span class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span>
+              <h3>What runs?</h3>
+            </div>
+            <div class="ag-cell"><p class="ag-tool">Know your design</p><ul class="ag-items">
+                <li class="ag-dir"><code>engine/</code><span>reads and checks</span><em class="ag-where">inside Figma</em></li>
+                <li class="ag-dir"><code>src/</code><span>builds and reports</span><em class="ag-where">in Node</em></li>
+              </ul></div>
+            <div class="ag-cell"><p class="ag-tool">Same Page</p><ul class="ag-items">
+                <li class="ag-dir"><code>skill/…/scripts/</code><span>checks the quotes</span><em class="ag-where">in Node</em></li>
+                <li class="ag-dir"><code>scripts/</code><span>syncs the skill</span><em class="ag-where">PowerShell</em></li>
+              </ul></div>
+          </li>
+          <li class="ag-row ag-row--change">
+            <div class="ag-q">
+              <span class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></span>
+              <h3>What changes per project?</h3>
+            </div>
+            <div class="ag-cell"><p class="ag-tool">Know your design</p><ul class="ag-items">
+                <li class="ag-dir"><code>projects/</code><span>one config per file</span></li>
+                <li class="ag-dir"><code>templates/</code><span>system document</span></li>
+              </ul></div>
+            <div class="ag-cell"><p class="ag-tool">Same Page</p><p class="ag-none">Nothing inside the tool. Each run writes its own folder, outside it.</p></div>
+          </li>
+          <li class="ag-row ag-row--proof">
+            <div class="ag-q">
+              <span class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 10.5l2 2 3-3.5"/></svg></span>
+              <h3>How do I know it works?</h3>
+            </div>
+            <div class="ag-cell"><p class="ag-tool">Know your design</p><ul class="ag-items">
+                <li class="ag-dir"><code>tests/</code><span>does the tool work?</span></li>
+                <li class="ag-dir"><code>evidence/</code><span>what each run found</span></li>
+                <li class="ag-dir"><code>audit/</code><span>how it was broken</span></li>
+                <li class="ag-dir"><code>examples/</code><span>a sample result</span></li>
+              </ul></div>
+            <div class="ag-cell"><p class="ag-tool">Same Page</p><ul class="ag-items">
+                <li class="ag-dir"><code>tests/</code><span>does the tool work?</span></li>
+                <li class="ag-dir"><code>examples/</code><span>real runs</span></li>
+              </ul></div>
+          </li>
+          </ul>
         </div>
-        <ul class="ul-list">
-          <li><strong>Configuration apart from behaviour.</strong> In Know your design, a new Figma file starts with a new config in <code>projects/</code>.</li>
-          <li><strong>Tests apart from evidence.</strong> Tests ask whether the tool works. Evidence keeps what happened on a real file.</li>
-          <li><strong>Before moving a file,</strong> check who calls it, what it receives and what it returns.</li>
-        </ul>
+        <p class="ag-rule"><strong>Tests apart from evidence.</strong> Tests ask whether the tool works. Evidence keeps what happened on a real file.</p>
+        <p class="ag-rule"><strong>Before moving a file,</strong> check who calls it, what it receives and what it returns.</p>
       </div>
     </section>
 
-    <!-- UNPROVEN -->
-    <section class="section" id="unproven">
+    <!-- SHOWN -->
+    <section class="section" id="shown">
       <div class="container">
-        <span class="section-label">Not proven yet</span>
-        <h2 class="section-title">What I <span class="accent">do not know</span></h2>
-        <ul class="ul-list">
-          <li>Whether anyone else can use these flows. No second person has run them.</li>
-          <li>Whether they save time. Nothing was timed.</li>
-          <li>Whether they work beyond my own concept projects and pages.</li>
+        <span class="section-label">Evidence</span>
+        <h2 class="section-title">What I <span class="accent">can show</span></h2>
+        <ul class="ag-numbers">
+          <li><strong>612 &rarr; 0</strong><span>Errors on nine DuoGit screens with the same rules, and 434 warnings to 0. A stricter check then found 31 more, not fixed yet.</span></li>
+          <li><strong>249</strong><span>Design tokens in two systems, generated from Figma: 130 in Cuak and 119 in DuoGit.</span></li>
+          <li><strong>276</strong><span>Automated tests: 134 in Know your design, all passing, and 142 in Same Page, where 133 pass and 9 mark known gaps.</span></li>
         </ul>
+        <a class="ag-link ag-evidence" href="./know-your-design.html">See the runs behind these numbers &rarr;</a>
+        <p class="section-text ag-limits"><strong>Where it stands:</strong> one user, me, on my own concept projects. Cuak does not pass yet, nobody else has run these flows and I have not timed them.</p>
       </div>
     </section>
 

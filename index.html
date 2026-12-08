@@ -9,9 +9,10 @@
     <meta property="og:description" content="Jose Alvarez — UI/UX Designer. I design product interfaces around behaviour: progression systems, state machines and the design systems that keep them consistent.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://odejbyjose.com/">
-    <meta property="og:image" content="https://odejbyjose.com/assets/img/og-cover.jpg">
+    <meta property="og:image" content="https://odejbyjose.com/assets/img/og-cover-d.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jose Alvarez: UI/UX designer, getting closer to the code, with the Cuak and Duo Git mascots">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://odejbyjose.com/">
     <link rel="alternate" hreflang="en" href="https://odejbyjose.com/">
@@ -34,9 +35,9 @@
     }
     </script>
     <link rel="stylesheet" href="./assets/css/tokens.css?v=10" />
-    <link rel="stylesheet" href="./assets/css/paper.css?v=28" />
-    <link rel="stylesheet" href="./assets/css/styles.css?v=6" />
-    <link rel="stylesheet" href="./assets/css/home.css?v=83" />
+    <link rel="stylesheet" href="./assets/css/paper.css?v=29" />
+    <link rel="stylesheet" href="./assets/css/styles.css?v=7" />
+    <link rel="stylesheet" href="./assets/css/home.css?v=85" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <!-- Display sans + handwriting for the annotation layer -->
@@ -77,9 +78,8 @@
         <div class="nav-links">
           <a href="#work"><svg class="nav-ico" aria-hidden="true"><use href="./assets/img/icons.svg#i-view"/></svg>Work</a>
           <a data-review="hidden" href="./pages/methodology.html"><svg class="nav-ico" aria-hidden="true"><use href="./assets/img/icons.svg#i-read"/></svg>Framework</a>
-          <a href="./pages/craft.html"><svg class="nav-ico" aria-hidden="true"><use href="./assets/img/icons.svg#i-build"/></svg>Craft</a>
-          <a href="./pages/resume.html"><svg class="nav-ico" aria-hidden="true"><use href="./assets/img/icons.svg#i-resume"/></svg>Resume</a>
           <a href="./pages/about.html"><svg class="nav-ico" aria-hidden="true"><use href="./assets/img/icons.svg#i-about"/></svg>About</a>
+          <a href="./pages/resume.html"><svg class="nav-ico" aria-hidden="true"><use href="./assets/img/icons.svg#i-resume"/></svg>Resume</a>
         </div>
       </nav>
     </header>
@@ -293,14 +293,15 @@
       <section class="work now" id="now">
         <div class="container">
           <p class="section-label">What I'm working on now</p>
-          <div class="note-lg now-sheet">
-            <div class="note-lg-head">
-              <span class="note-lg-ico" aria-hidden="true"><svg><use href="./assets/img/icons.svg#i-system"/></svg></span>
-              <h3><a class="now-title" href="./pages/agentic-workflows.html">Agentic workflows applied to design</a></h3>
-            </div>
-            <p>Right now I'm building agentic workflows for design work: an AI agent reads a design file, checks it against the project's own rules and reports what drifted, so the project stays organised without me policing it by hand.</p>
-            <p><strong>The first one is small and real.</strong> Know your design checks Figma screens against their design system. I have run it on two concept projects of mine, and it was audited to find where it breaks.</p>
-            <p><a class="now-link" href="./pages/agentic-workflows.html">Why, what for and how <span aria-hidden="true">&rarr;</span></a></p>
+          <div class="now-feature">
+            <h3 class="now-headline"><a href="./pages/agentic-workflows.html">Agentic workflows applied to design</a></h3>
+            <p class="now-lead">Right now I'm building flows where an AI agent checks design work against the project's own rules. This is what the first one found on DuoGit, a concept project of mine.</p>
+            <ol class="now-stats">
+              <li class="now-stat now-stat--before"><strong>612</strong><span>errors on nine screens</span></li>
+              <li class="now-stat now-stat--after"><strong>0</strong><span>after the fixes, same rules</span></li>
+              <li class="now-stat now-stat--more"><strong>31</strong><span>more, once the check got stricter</span></li>
+            </ol>
+            <a class="now-cta" href="./pages/agentic-workflows.html">Why, what for and how <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
       </section>
@@ -434,7 +435,7 @@
       <div class="container">
         <div class="footer-cta taped">
           <div class="footer-cta-row">
-            <p class="cta-text">Open to junior and mid <span class="accent">UI/UX roles</span>, and to contracts.</p>
+            <p class="cta-text">Open to <span class="accent">UI/UX roles</span> and contracts.</p>
             <a class="cta-accent cta-link" href="mailto:josealvarezswork@gmail.com"><svg class="ico" aria-hidden="true"><use href="./assets/img/icons.svg#i-mail"/></svg>Email me</a>
           </div>
         </div>

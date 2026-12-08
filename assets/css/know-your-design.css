@@ -1,5 +1,6 @@
 /* Know your design page. Chips, cards, steps and lists come from same-page.css;
-   this file holds only the flow diagram, the result table and the screen pairs. */
+   this file holds only the flow diagram, the result table and the screen pairs.
+   The Same Page case page also loads it, for the same flow diagram (.kyd-*). */
 
 /* Flow diagram on a dotted canvas. Boxes are steps, diamonds are decisions and
    the dashed rail is the way back after a fix. The "Yes" line goes straight down

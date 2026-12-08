@@ -1448,6 +1448,28 @@ body.page-home .esa-card.is-active { transform: translateY(-4px); }
 .now-title { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .now-title:hover { text-decoration-thickness: 2px; }
 
+/* The current work is the one block on the page that leads with numbers, so it
+   does not read as one more project card. */
+.now-feature { margin-top: var(--s-20); padding: var(--s-32) var(--s-20); border: 1px solid var(--accent); border-radius: 24px; background: linear-gradient(140deg, #35246f 0%, #22184a 70%); box-shadow: 0 30px 60px -36px rgba(124, 92, 224, .9); }
+.now-headline { margin: 0; max-width: 18ch; font-size: clamp(30px, 5vw, 52px); line-height: 1.08; letter-spacing: -.01em; color: #f4f0e8; }
+.now-headline a { color: inherit; text-decoration: none; }
+.now-headline a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.now-lead { margin: var(--s-16) 0 0; max-width: 62ch; color: #d6cff2; font-size: 15.5px; line-height: 1.65; }
+.now-stats { display: grid; gap: var(--s-12); margin: var(--s-32) 0 0; padding: 0; list-style: none; }
+.now-stat { display: grid; grid-template-columns: minmax(96px, auto) 1fr; align-items: center; column-gap: var(--s-16); padding: var(--s-12) var(--s-20); border-radius: 16px; background: rgba(12, 8, 32, .42); }
+.now-stat strong { font-size: clamp(44px, 8vw, 84px); line-height: 1; font-weight: 800; font-variant-numeric: tabular-nums; }
+.now-stat span { color: #d6cff2; font-size: 14px; line-height: 1.45; }
+.now-stat--before strong { color: #f5a3b3; }
+.now-stat--after strong { color: #a9e6c8; }
+.now-stat--more strong { color: #fbe08f; }
+.now-cta { display: inline-flex; align-items: center; gap: var(--s-8); min-height: 48px; margin-top: var(--s-32); padding: 0 var(--s-24); border-radius: 999px; background: #f4f0e8; color: #1e1636; font-size: 15px; font-weight: 700; justify-content: center; text-align: center; }
+.now-cta:hover { background: #fff; transform: translateY(-1px); }
+@media (min-width: 800px) {
+  .now-feature { padding: var(--s-48); }
+  .now-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .now-stat { grid-template-columns: 1fr; row-gap: var(--s-8); padding: var(--s-24); }
+}
+
 /* --- PROJECT RAIL --------------------------------------------------------
    One row moved sideways: a tall picture, then name, one line and a tag.
    Same ground, paper and project colours as the rest of the home.         */

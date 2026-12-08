@@ -25,8 +25,9 @@
   <link rel="stylesheet" href="../assets/css/tokens.css?v=10" />
   <link rel="stylesheet" href="../assets/css/system.css?v=7">
   <link rel="stylesheet" href="../assets/css/pages.css?v=5">
-  <link rel="stylesheet" href="../assets/css/paper.css?v=28" />
+  <link rel="stylesheet" href="../assets/css/paper.css?v=29" />
   <link rel="stylesheet" href="../assets/css/same-page.css?v=3">
+  <link rel="stylesheet" href="../assets/css/know-your-design.css?v=7">
 </head>
 
 <body>
@@ -61,9 +62,8 @@
       <div class="nav-links">
           <a href="../index.html#work"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-view"/></svg>Work</a>
           <a data-review="hidden" href="./methodology.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-read"/></svg>Framework</a>
-          <a href="./craft.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-build"/></svg>Craft</a>
-          <a href="./resume.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-resume"/></svg>Resume</a>
           <a href="./about.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-about"/></svg>About</a>
+          <a href="./resume.html"><svg class="nav-ico" aria-hidden="true"><use href="../assets/img/icons.svg#i-resume"/></svg>Resume</a>
         </div>
     </nav>
   </header>
@@ -136,6 +136,137 @@
           <li><span class="ul-num">8</span><div><strong>Case-study skeleton</strong><span class="ul-gate">Holes for my decisions. The final check fails while any remain.</span></div></li>
           <li><span class="ul-num">9</span><div><strong>Page audit</strong><span class="ul-gate">Exact quotes, a fix list, then a re-audit after I edit.</span></div></li>
         </ol>
+      </div>
+    </section>
+
+    <!-- HOW AN AUDIT RUNS -->
+    <section class="section" id="flow">
+      <div class="container">
+        <span class="section-label">How a page audit runs</span>
+        <h2 class="section-title">The model proposes, <span class="accent">a script checks the quotes</span></h2>
+        <p class="section-text">This is Mode A. A box is a step. A diamond is a yes-or-no decision. The labels show what the code enforces, what it only warns about and what depends on following the flow.</p>
+
+        <div class="kyd-flow">
+          <ul class="kyd-legend" aria-label="How to read the diagram">
+            <li><span class="kyd-shape kyd-shape--step" aria-hidden="true"></span>Step</li>
+            <li><span class="kyd-shape kyd-shape--decision" aria-hidden="true"></span>Decision</li>
+            <li><span class="kyd-gate kyd-gate--code">Code enforces it</span> no pass without it</li>
+            <li><span class="kyd-gate kyd-gate--part">Code warns</span> says so, does not block</li>
+            <li><span class="kyd-gate kyd-gate--none">Not enforced</span> depends on following the flow</li>
+            <li><span class="kyd-who kyd-who--script">Script</span> fetches and checks</li>
+            <li><span class="kyd-who kyd-who--agent">Agent</span> reads and writes the audit</li>
+            <li><span class="kyd-who kyd-who--me">Me</span> decides and edits</li>
+          </ul>
+
+          <ol class="kyd-path" aria-label="How a page audit runs">
+            <li class="kyd-row">
+              <div class="kyd-node">
+                <span class="kyd-ico kyd-ico--lilac" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg></span>
+                <div class="kyd-body">
+                  <span class="kyd-tag">Start</span>
+                  <strong>Pages I published</strong>
+                  <span>Case studies and design-system pages, as files or from a URL of my own.</span>
+                  <span class="kyd-actors"><span class="kyd-who kyd-who--me">Me</span></span>
+                </div>
+              </div>
+            </li>
+            <li class="kyd-row is-loop-start">
+              <span class="kyd-return">Audit again</span>
+              <i class="kyd-through" aria-hidden="true"></i>
+              <div class="kyd-diamond is-partial">
+                <span class="kyd-diamond-tag">Fetch</span>
+                <strong>Pages readable?</strong>
+                <span class="kyd-who kyd-who--script">Script</span>
+              </div>
+              <div class="kyd-aside is-right">
+                <span class="kyd-answer kyd-answer--no">No</span>
+                <strong>Render them in a browser</strong>
+                <span>A page drawn by JavaScript is saved from a real browser. A login wall stops the run.</span>
+                <span class="kyd-gate kyd-gate--part">Code warns</span>
+                <span class="kyd-again">&#8635; Save the page again</span>
+                <span class="kyd-actors"><span class="kyd-who kyd-who--agent">Agent</span></span>
+              </div>
+            </li>
+            <li class="kyd-row is-loop">
+              <span class="kyd-answer kyd-answer--yes">Yes</span>
+              <div class="kyd-node">
+                <span class="kyd-ico kyd-ico--sky" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg></span>
+                <div class="kyd-body">
+                  <span class="kyd-tag">Read</span>
+                  <strong>Compare the pages</strong>
+                  <span>Counts, metrics, names and claims, across pages and inside each one.</span>
+                  <span class="kyd-actors"><span class="kyd-who kyd-who--agent">Agent</span></span>
+                </div>
+              </div>
+            </li>
+            <li class="kyd-row is-loop">
+              <div class="kyd-node">
+                <span class="kyd-ico kyd-ico--mint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 7l3 3"/></svg></span>
+                <div class="kyd-body">
+                  <span class="kyd-tag">Findings</span>
+                  <strong>Quote every finding</strong>
+                  <span>Contradictions, unsupported claims, metrics and gaps, each with the exact sentence.</span>
+                  <span class="kyd-actors"><span class="kyd-who kyd-who--agent">Agent</span></span>
+                </div>
+              </div>
+            </li>
+            <li class="kyd-row is-loop is-back">
+              <i class="kyd-through" aria-hidden="true"></i>
+              <div class="kyd-diamond">
+                <span class="kyd-diamond-tag">Validator</span>
+                <strong>Quotes on the page?</strong>
+                <span class="kyd-who kyd-who--script">Script</span>
+              </div>
+              <div class="kyd-aside is-left">
+                <span class="kyd-answer kyd-answer--no">No</span>
+                <strong>Correct the finding</strong>
+                <span>A quote the script cannot find fails the audit. So does an audit with no quotes.</span>
+                <span class="kyd-gate kyd-gate--code">Code enforces it</span>
+                <span class="kyd-again">&#8635; Check the quotes again</span>
+                <span class="kyd-actors"><span class="kyd-who kyd-who--agent">Agent</span></span>
+              </div>
+            </li>
+            <li class="kyd-row is-loop">
+              <span class="kyd-answer kyd-answer--yes">Yes</span>
+              <div class="kyd-node">
+                <span class="kyd-ico kyd-ico--rose" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg></span>
+                <div class="kyd-body">
+                  <span class="kyd-tag">Fix list</span>
+                  <strong>Rank what to fix</strong>
+                  <span>Grouped A, B and C, with options. It leaves the decisions open.</span>
+                  <span class="kyd-actors"><span class="kyd-who kyd-who--agent">Agent</span></span>
+                </div>
+              </div>
+            </li>
+            <li class="kyd-row is-loop-end is-back">
+              <i class="kyd-through" aria-hidden="true"></i>
+              <div class="kyd-diamond is-open">
+                <span class="kyd-diamond-tag">Review</span>
+                <strong>Nothing left to fix?</strong>
+                <span class="kyd-who kyd-who--me">Me</span>
+              </div>
+              <div class="kyd-aside is-left">
+                <span class="kyd-answer kyd-answer--no">No</span>
+                <strong>Edit the pages</strong>
+                <span>Then a new audit, in a fresh context, reports what was fixed, what is open and what is new.</span>
+                <span class="kyd-gate kyd-gate--none">Fresh context: not enforced</span>
+                <span class="kyd-again">&#8635; Audit the pages again</span>
+                <span class="kyd-actors"><span class="kyd-who kyd-who--me">Me</span><span class="kyd-who kyd-who--agent">Agent</span></span>
+              </div>
+            </li>
+            <li class="kyd-row">
+              <span class="kyd-answer kyd-answer--yes">Yes</span>
+              <div class="kyd-end">
+                <strong>Done for this version</strong>
+                <span>An audit belongs to the text it read. After an edit, old quotes stop matching.</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <p class="section-text" style="margin-top:var(--s-24)">
+          The script proves that a quote exists. Whether a finding matters is my call.
+        </p>
       </div>
     </section>
 
